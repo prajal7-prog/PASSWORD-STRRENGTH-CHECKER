@@ -1,0 +1,67 @@
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+}
+
+.input-group {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+#toggleBtn {
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 0 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.meter {
+    background: #eee;
+    height: 8px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+#bar {
+    height: 100%;
+    width: 0%;
+    transition: 0.4s;
+}
+
+.hints {
+    text-align: left;
+    font-size: 0.8rem;
+    color: #666;
+    padding-left: 20px;
+}
+
+/* Strength Colors */
+.weak { background: #ff4d4d; width: 33% !important; }
+.medium { background: #ffa500; width: 66% !important; }
+.strong { background: #2ecc71; width: 100% !important; }
